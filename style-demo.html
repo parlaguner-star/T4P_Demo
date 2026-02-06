@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech4Peace | Living Style Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .guide-section {
+            padding: 60px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .guide-title {
+            color: var(--imperial-purple);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .color-swatch {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .swatch-box {
+            height: 120px;
+        }
+
+        .swatch-info {
+            padding: 1rem;
+            background: white;
+        }
+
+        .swatch-info code {
+            display: block;
+            font-size: 0.8rem;
+            margin-top: 0.5rem;
+        }
+
+        .component-preview {
+            background: #f9f9f9;
+            padding: 3rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 2rem;
+        }
+
+        .dark-preview {
+            background: var(--royal-depth);
+            color: var(--text-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dark-preview::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: var(--dot-pattern);
+            background-size: 20px 20px;
+            opacity: 0.2;
+        }
+
+        .label {
+            display: inline-block;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            font-size: 0.8rem;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+    <header style="position: static; margin-bottom: 40px;">
+        <nav class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Logo" class="nav-logo">
+            </div>
+            <div style="font-weight: 700; color: white;">LIVING STYLE GUIDE</div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- COLORS -->
+        <section class="guide-section">
+            <span class="guide-title">1. Color Palette</span>
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: var(--imperial-purple);"></div>
+                    <div class="swatch-info">
+                        <strong>Imperial Purple</strong>
+                        <code>#431943</code>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: var(--gilded-amber);"></div>
+                    <div class="swatch-info">
+                        <strong>Gilded Amber</strong>
+                        <code>#fdb706</code>
+                    </div>
+                </div>
+                <!-- Charcoal -->
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: #262626;"></div>
+                    <div class="swatch-info">
+                        <strong>Charcoal (Text)</strong>
+                        <code>#262626</code>
+                        <small>Body text (Light BG)</small>
+                    </div>
+                </div>
+                <!-- Light Gray -->
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: #F0F0F0;"></div>
+                    <div class="swatch-info">
+                        <strong>Light Gray (Text)</strong>
+                        <code>#F0F0F0</code>
+                        <small>Body text (Dark BG)</small>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: var(--deep-nebula);"></div>
+                    <div class="swatch-info">
+                        <strong>Deep Nebula</strong>
+                        <code>#dd2e24</code>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch-box" style="background: var(--text-primary);"></div>
+                    <div class="swatch-info">
+                        <strong>Charcoal Text</strong>
+                        <code>#262626</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TYPOGRAPHY -->
+        <section class="guide-section">
+            <span class="guide-title">2. Typography</span>
+            <div class="component-preview">
+                <h1>Heading One (Poppins 700)</h1>
+                <h2>Heading Two (Poppins 700)</h2>
+                <h3>Heading Three (Poppins 600)</h3>
+                <p>Body text (Open Sans 400). Tech4Peace is the robotics team of Açı High School, dedicated to building
+                    a more peaceful future through technology and innovation.</p>
+                <p><strong>Bold Body Text (Open Sans 600)</strong></p>
+                <span class="text-gradient" style="font-size: 2rem; font-weight: 700;">Text with Vibrant Gradient</span>
+            </div>
+        </section>
+
+        <!-- BUTTONS -->
+        <section class="guide-section">
+            <span class="guide-title">3. Buttons & Interactions</span>
+            <div class="component-preview">
+                <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                    <div>
+                        <span class="label">Primary Button</span><br>
+                        <a href="#" class="btn-primary">Primary Action</a>
+                    </div>
+                    <div style="background: var(--imperial-purple); padding: 20px; border-radius: 8px;">
+                        <span class="label" style="color: white; opacity: 0.6;">Secondary on Dark</span><br>
+                        <a href="#" class="btn-secondary">Secondary Action</a>
+                    </div>
+                    <div>
+                        <span class="label">Nav CTA</span><br>
+                        <div style="background: var(--imperial-purple); padding: 15px; border-radius: 4px;">
+                            <a href="#" class="btn-primary"
+                                style="background: var(--gilded-amber); color: var(--imperial-purple) !important;">Support
+                                Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARDS -->
+        <section class="guide-section">
+            <span class="guide-title">4. Component Cards</span>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- New Pillar Card -->
+                <div class="pillar-card">
+                    <div class="pillar-img">
+                        <img src="assets/robot_action.png" alt="Card Image">
+                    </div>
+                    <div class="pillar-content">
+                        <div class="pillar-tag">Innovation</div>
+                        <h3>Feature Title</h3>
+                        <p>High-readability description using the technical design system with amber accent indicators.
+                        </p>
+                        <a href="#" class="btn-primary" style="margin-top: 1rem; width: fit-content;">Action</a>
+                    </div>
+                </div>
+                <!-- Standard Card -->
+                <div class="dark-section" style="padding: 2rem; border-radius: 8px;">
+                    <span class="label" style="color: white; opacity: 0.6;">Standard Dark Card</span>
+                    <div class="card">
+                        <h3>Innovation Lead</h3>
+                        <p>Standard text card for dark sections using secondary highlights.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUTREACH BRANDING -->
+        <section class="guide-section">
+            <span class="guide-title">5. Outreach Pillars Branding</span>
+            <div class="dark-preview"
+                style="padding: 4rem; border-radius: 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                <div class="outreach-branding"><span class="tech">Tech</span><span class="four">4</span><span
+                        class="peace">Advocacy</span></div>
+                <div class="outreach-branding"><span class="tech">Tech</span><span class="four">4</span><span
+                        class="peace">EDI</span></div>
+                <div class="outreach-branding"><span class="tech">Tech</span><span class="four">2</span><span
+                        class="peace">Partner</span></div>
+                <div class="outreach-branding"><span class="tech">Tech</span><span class="four">4</span><span
+                        class="peace">Sustainability</span></div>
+            </div>
+        </section>
+
+        <!-- SECTION VARIATIONS -->
+        <section class="guide-section">
+            <span class="guide-title">7. Section Background Variations</span>
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <div class="dark-section" style="padding: 2rem; border-radius: 8px;">
+                    <h3 class="section-title">Royal Depth (Purple)</h3>
+                    <p>Primary brand sections and immersive storytelling.</p>
+                </div>
+                <div class="newsletter-section solid-dark" style="padding: 2rem; border-radius: 8px; margin: 0;">
+                    <h3 class="section-title">Solid Dark (Charcoal)</h3>
+                    <p>Secondary dark sections, newsletters, and footer-adjacent areas.</p>
+                </div>
+                <div class="white-section" style="padding: 2rem; border-radius: 8px; border: 1px solid #eee;">
+                    <h2 class="section-title">Pure White</h2>
+                    <p>High-readability text blocks, technical documentation, and EDI planning.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 100px;">
+        <div class="container text-center">
+            <p>Tech4Peace Living Style Guide &copy; 2025</p>
+        </div>
+    </footer>
+</body>
+
+</html>

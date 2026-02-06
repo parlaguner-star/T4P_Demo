@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Tech4Peace | Get In Touch</title>
+    <meta name="description"
+        content="Contact Tech4Peace #8153 for sponsorship inquiries, partnership opportunities, or to learn more about our robotics programs.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Tech4Peace">
+    <meta property="og:description" content="Get in touch with Turkey's award-winning robotics team.">
+    <meta property="og:image" content="https://tech4peace.team/assets/logo.png">
+
+    <!-- Favicon & Theme -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <meta name="theme-color" content="#431943">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <div class="noise-overlay"></div>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/logo.png" alt="Tech4Peace Logo" class="nav-logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="competitions.html">Competitions</a></li>
+                <li><a href="outreach.html">Outreach</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="contact.html" class="btn-primary active">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- HERO -->
+        <section class="glass-hero" style="min-height: 50vh;">
+            <div class="container">
+                <div class="tech-badge fade-in">
+                    <span class="dot"></span>
+                    GET IN TOUCH
+                </div>
+                <h1 class="display-1 fade-in">Let's <span class="gradient-text-vibrant">Connect</span></h1>
+                <p class="fade-in-delay" style="max-width: 650px; font-size: 1.25rem; opacity: 0.9;">
+                    Whether you're interested in sponsorship, partnership, or just want to learn more
+                    about Tech4Peace, we'd love to hear from you.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="white-section" style="padding: 100px 0;">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div>
+                        <span class="section-tag red">Send a Message</span>
+                        <h2 class="section-title" style="color: var(--text-primary); margin-bottom: 2rem;">Contact Form
+                        </h2>
+
+                        <form class="contact-form" action="#" method="POST">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                                <div>
+                                    <label for="name"
+                                        style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Full
+                                        Name *</label>
+                                    <input type="text" id="name" name="name" required
+                                        style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #ddd; border-radius: var(--radius-sm); font-size: 1rem;">
+                                </div>
+                                <div>
+                                    <label for="email"
+                                        style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Email
+                                        Address *</label>
+                                    <input type="email" id="email" name="email" required
+                                        style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #ddd; border-radius: var(--radius-sm); font-size: 1rem;">
+                                </div>
+                            </div>
+
+                            <div style="margin-bottom: 1rem;">
+                                <label for="subject"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Subject
+                                    *</label>
+                                <select id="subject" name="subject" required
+                                    style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #ddd; border-radius: var(--radius-sm); font-size: 1rem; background: white;">
+                                    <option value="">Select a topic...</option>
+                                    <option value="sponsorship">Sponsorship Inquiry</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="mentorship">Mentorship/Volunteering</option>
+                                    <option value="media">Media/Press</option>
+                                    <option value="join">Join the Team</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div style="margin-bottom: 1rem;">
+                                <label for="organization"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Organization
+                                    (Optional)</label>
+                                <input type="text" id="organization" name="organization"
+                                    style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #ddd; border-radius: var(--radius-sm); font-size: 1rem;">
+                            </div>
+
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="message"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Message
+                                    *</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #ddd; border-radius: var(--radius-sm); font-size: 1rem; resize: vertical;"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <span class="section-tag">Quick Contact</span>
+                        <h2 class="section-title" style="color: var(--text-primary); margin-bottom: 2rem;">Reach Us
+                            Directly</h2>
+
+                        <div style="margin-bottom: 2rem;">
+                            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                                <span class="material-icons"
+                                    style="color: var(--imperial-purple); font-size: 1.5rem;">email</span>
+                                <div>
+                                    <h4 style="color: var(--text-primary); margin-bottom: 0.25rem;">Email</h4>
+                                    <a href="mailto:tech4peace@acischools.k12.tr"
+                                        style="color: var(--deep-nebula);">tech4peace@acischools.k12.tr</a>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                                <span class="material-icons"
+                                    style="color: var(--imperial-purple); font-size: 1.5rem;">person</span>
+                                <div>
+                                    <h4 style="color: var(--text-primary); margin-bottom: 0.25rem;">PR & Sponsorship
+                                    </h4>
+                                    <p style="color: var(--text-secondary); margin-bottom: 0.25rem;">Parla Güner – PR
+                                        Mentor</p>
+                                    <a href="tel:+905333740407" style="color: var(--deep-nebula);">+90 533 374 04
+                                        07</a><br>
+                                    <a href="mailto:Parla.Guner@acischools.k12.tr"
+                                        style="color: var(--text-secondary); font-size: 0.9rem;">Parla.Guner@acischools.k12.tr</a>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                                <span class="material-icons"
+                                    style="color: var(--imperial-purple); font-size: 1.5rem;">engineering</span>
+                                <div>
+                                    <h4 style="color: var(--text-primary); margin-bottom: 0.25rem;">Technical Inquiries
+                                    </h4>
+                                    <p style="color: var(--text-secondary); margin-bottom: 0.25rem;">Selim Çile – Lead
+                                        Mentor</p>
+                                    <a href="tel:+905058895509" style="color: var(--deep-nebula);">+90 505 889 55
+                                        09</a><br>
+                                    <a href="mailto:Selim.cile@acischools.k12.tr"
+                                        style="color: var(--text-secondary); font-size: 0.9rem;">Selim.cile@acischools.k12.tr</a>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                                <span class="material-icons"
+                                    style="color: var(--imperial-purple); font-size: 1.5rem;">location_on</span>
+                                <div>
+                                    <h4 style="color: var(--text-primary); margin-bottom: 0.25rem;">Location</h4>
+                                    <p style="color: var(--text-secondary);">Açı High School<br>Istanbul, Turkey</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            style="background: var(--imperial-purple); color: var(--text-light); padding: 2rem; border-radius: var(--radius-md);">
+                            <h4 style="margin-bottom: 1rem; color: var(--gilded-amber);">Sponsorship Inquiries</h4>
+                            <p style="opacity: 0.9; margin-bottom: 1rem;">
+                                Looking to partner with us? Download our sponsorship package for detailed information.
+                            </p>
+                            <a href="T4P_SponsorlukDosyası.pdf" download class="btn-secondary"
+                                style="display: inline-flex; align-items: center; gap: 0.5rem; border-color: var(--gilded-amber); color: var(--gilded-amber);">
+                                <span class="material-icons">download</span>
+                                Download PDF
+                            </a>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <h4 style="color: var(--text-primary); margin-bottom: 1rem;">Follow Us</h4>
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com/acihsrobotics/" target="_blank" rel="noopener"
+                                    aria-label="Instagram"><span class="material-icons">camera_alt</span></a>
+                                <a href="https://youtube.com/@tech4peace" target="_blank" rel="noopener"
+                                    aria-label="YouTube"><span class="material-icons">play_circle</span></a>
+                                <a href="https://linkedin.com/company/tech4peace" target="_blank" rel="noopener"
+                                    aria-label="LinkedIn"><span class="material-icons">business</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="dark-section" style="padding: 100px 0;">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 4rem;">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="display-1">Common Questions</h2>
+                </div>
+
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div class="premium-glass-card" style="padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: var(--gilded-amber); margin-bottom: 0.5rem;">How can I sponsor Tech4Peace?
+                        </h4>
+                        <p style="color: rgba(255,255,255,0.8);">
+                            Visit our <a href="sponsors.html" style="color: var(--gilded-amber);">Sponsors page</a> to
+                            see partnership tiers,
+                            or download our sponsorship PDF. You can also contact us directly.
+                        </p>
+                    </div>
+
+                    <div class="premium-glass-card" style="padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: var(--deep-nebula); margin-bottom: 0.5rem;">Can I join Tech4Peace if I'm not
+                            from Açı High School?</h4>
+                        <p style="color: rgba(255,255,255,0.8);">
+                            Our team members are Açı High School students, but we welcome mentors and volunteers from
+                            all backgrounds.
+                            We also support starting new teams in other schools through our outreach programs.
+                        </p>
+                    </div>
+
+                    <div class="premium-glass-card" style="padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: var(--gilded-amber); margin-bottom: 0.5rem;">How can I start a robotics team
+                            at my school?</h4>
+                        <p style="color: rgba(255,255,255,0.8);">
+                            Check out our <a href="outreach.html" style="color: var(--gilded-amber);">Outreach page</a>
+                            and Project Pangea initiative.
+                            We've helped start 30+ teams and can provide guidance for your school.
+                        </p>
+                    </div>
+
+                    <div class="premium-glass-card" style="padding: 2rem;">
+                        <h4 style="color: var(--deep-nebula); margin-bottom: 0.5rem;">What is FIRST Robotics?</h4>
+                        <p style="color: rgba(255,255,255,0.8);">
+                            FIRST (For Inspiration and Recognition of Science and Technology) is an international
+                            organization
+                            that runs robotics competitions for students. Learn more at
+                            <a href="https://www.firstinspires.org" target="_blank"
+                                style="color: var(--deep-nebula);">firstinspires.org</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="Tech4Peace Logo" class="footer-logo">
+                <p>Açı HS Robotics Team #8153. Engineering a peaceful future since 2019.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="competitions.html">Competitions</a></li>
+                    <li><a href="outreach.html">Outreach</a></li>
+                    <li><a href="sponsors.html">Sponsors</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/acihsrobotics/" target="_blank" rel="noopener"
+                        aria-label="Instagram"><span class="material-icons">camera_alt</span></a>
+                    <a href="https://youtube.com/@tech4peace" target="_blank" rel="noopener" aria-label="YouTube"><span
+                            class="material-icons">play_circle</span></a>
+                    <a href="https://linkedin.com/company/tech4peace" target="_blank" rel="noopener"
+                        aria-label="LinkedIn"><span class="material-icons">business</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 Tech4Peace Robotics. All Rights Reserved. | Açı High School, Istanbul</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
